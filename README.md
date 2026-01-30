@@ -31,3 +31,6 @@ The extracted weather data is then organized into two lists: one for labels and 
 Using Matplotlib, the program creates a bar chart that visually represents the weather conditions of the selected city. Each bar corresponds to a specific weather parameter. The program also adds text labels on top of each bar to display the exact numerical value, improving readability and clarity.
 
 Finally, a title is added to the graph, dynamically including the city name entered by the user. The graph is then displayed using plt.show(). This visualization allows users to quickly compare different weather parameters at a glance, making the data easier to understand than raw numbers alone.
+
+*OUTPUT*:
+<img width="1920" height="1017" alt="Image" src="https://github.com/user-attachments/assets/72d80876-8ffb-42c6-bd28-fb698b0cfe09" />
